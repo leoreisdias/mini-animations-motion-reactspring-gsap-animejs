@@ -129,3 +129,26 @@ Use for:
 - **CSS/WAAPI** for trivial loops/hover.
 - Pull **GSAP** only for choreographies/scroll scrubbing/complex timelines.
 - Pull **Anime.js** only for very small, imperative SVG/DOM touches.
+
+Perfeito — dá pra encaixar essa nova seção logo antes do encerramento do guia, tipo como um apêndice de referência. Aqui vai o trecho já formatado pra colar direto:
+
+---
+
+## 📚 Documentation & Learning Experience
+
+All the libraries covered here offer well-structured documentation, but their **learning dynamics differ**:
+
+- **Motion** – Exceptionally clear docs with interactive examples and live sandboxes. The _Examples_ and _Tutorials_ sections are broad and practical, covering UI, layout, and SVG use cases.
+  ⚠️ Some of the most advanced tutorials and component patterns are locked behind **Motion Plus**, the paid tier.
+
+- **GSAP** – Shorter but highly effective docs. The **“Learn”** section focuses on fundamentals with embedded CodePens, and its API reference is concise yet complete.
+  Its biggest strength is the **community ecosystem** — the forums, demos, and GreenSock’s own CodePen collections make it one of the most learn-by-doing experiences in the field.
+
+- **React Spring** – Straightforward reference with a strong conceptual focus on physics, but fewer live examples compared to Motion or GSAP.
+  The official sandbox links help, yet the learning curve can feel steeper for beginners.
+
+- **Anime.js v4** – Simple and visually focused, ideal for quick adoption.
+  Documentation is light but direct — enough to get you animating fast, though without the deeper guides or advanced patterns found in Motion or GSAP.
+
+- **CSS / WAAPI** – Fully native and extensively documented across MDN and browser dev tools.
+  While not centralized under a single “brand,” the ecosystem offers endless examples, especially for one-shot and looping effects.
