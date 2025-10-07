@@ -1,4 +1,4 @@
-## 🎯 Compare Motion, React Spring, GSAP, Animejs.com
+## 🎯 Compare Motion, React Spring, GSAP, Anime.js
 
 > Animation clarity, consistent decisions.
 >
@@ -49,7 +49,7 @@ Use for:
 - Drag/slider physics, fluid reordering, cross-fade/scale with natural “settling”
   Why:
   - Fine-grained spring params (`tension`, `friction`, `mass`, `precision`)
-  Notes:
+    Notes:
   - Slightly more boilerplate; shines when you need **real physics knobs**
 
 ### 🧪 GSAP — _Timelines, choreography, and scroll power_
@@ -59,7 +59,7 @@ Use for:
 - Complex sequences, labels, reversible timelines, **ScrollTrigger-**style experiences
   Why:
   - Industry-grade control over sequencing/scrubbing
-  Notes:
+    Notes:
   - Heavier; **JS-loop based** (not WAAPI). The license is closed-source and restrictive for **Webflow competitor**s.
 
 ### 🧪 Anime.js v4 — _Lightweight imperative keyframes & SVG_
@@ -69,7 +69,7 @@ Use for:
 - Quick DOM/SVG keyframes, hand-tuned elastic/back “spring-like” looks
   Why:
   - Small, direct, visual
-  Notes:
+    Notes:
   - **Background tab**: tends to stall or need a manual restart on `visibilitychange` (DX hit)
   - Prefer only when you **really** need its imperative feel for tiny effects
 
